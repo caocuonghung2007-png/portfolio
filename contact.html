@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Hung Cao for Software Engineering Internships">
+  <title>Contact | Hung Cao Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">HungCao<span>.dev</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" class="btn-outline" aria-pressed="false">
+        Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="container section">
+    <div class="grid-2">
+      <div>
+        <h1>About &amp; Contact</h1>
+        <p class="lead">
+          Second-year Software Engineering student in Can Tho, Vietnam, seeking Java Backend Developer internship opportunities.
+        </p>
+        <ul class="info-list">
+          <li><strong>Focus:</strong> Java, Spring Boot, SQL, REST APIs</li>
+          <li><strong>Location:</strong> Can Tho, Vietnam</li>
+          <li><strong>Availability:</strong> Open to Backend / Full-stack Internships</li>
+        </ul>
+      </div>
+
+      <form id="contact-form" class="card form-card" novalidate>
+        <h2>Send a Message</h2>
+
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="fullName" required minlength="2" placeholder="Nguyen Van A">
+          <small class="error-msg" id="name-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="recruiter@company.com">
+          <small class="error-msg" id="email-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required minlength="10" placeholder="Write your message here..."></textarea>
+          <small class="error-msg" id="message-error"></small>
+        </div>
+
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Cao Cuong Hung. Built from scratch with HTML5, CSS3 &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

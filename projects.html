@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Software Engineering Projects by Hung Cao">
+  <title>Projects | Hung Cao Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">HungCao<span>.dev</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="theme-toggle" class="btn-outline" aria-pressed="false">
+        Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="container section">
+    <h1>Software Engineering Projects</h1>
+    <p class="lead">Filter projects below by technology domain.</p>
+
+    <div class="filter-bar" role="group" aria-label="Project Category Filter">
+      <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+      <button type="button" class="filter-btn" data-filter="java">Java &amp; Backend</button>
+      <button type="button" class="filter-btn" data-filter="systems">C++ &amp; Systems</button>
+      <button type="button" class="filter-btn" data-filter="ai">Python &amp; AI</button>
+    </div>
+
+    <div class="grid-2" id="project-grid">
+      <article class="card project-card" data-category="java">
+        <span class="badge">Java &bull; Spring Boot &bull; PostgreSQL</span>
+        <h2>Enterprise Task &amp; Property API</h2>
+        <p>RESTful service built with Spring Boot, Java Records, MapStruct, and Spring Data JPA. Includes multi-criteria search queries and JUnit 5 unit tests.</p>
+      </article>
+
+      <article class="card project-card" data-category="ai">
+        <span class="badge">FastAPI &bull; Docker &bull; PostgreSQL</span>
+        <h2>Socratic Engineering Study Assistant</h2>
+        <p>Containerized web backend integrating LLM APIs with PostgreSQL persistence, running under a non-root container user via Docker Compose.</p>
+      </article>
+
+      <article class="card project-card" data-category="systems">
+        <span class="badge">C++ &bull; Raylib</span>
+        <h2>2D Top-Down Auto-Shooter Engine</h2>
+        <p>Custom C++ game architecture built without commercial engines, implementing object-pooled projectiles, cooldown timers, and 2D vector rotation.</p>
+      </article>
+
+      <article class="card project-card" data-category="systems">
+        <span class="badge">C &bull; Data Structures</span>
+        <h2>Low-Level Algorithms &amp; Huffman Decoder</h2>
+        <p>Implementation of pointer-based sorting algorithms, binary search trees, linked lists, and binary file decompression in standard C.</p>
+      </article>
+
+      <article class="card project-card" data-category="ai">
+        <span class="badge">Python &bull; NumPy &bull; Matplotlib</span>
+        <h2>Galactic AI Market Simulator</h2>
+        <p>Console simulation modeling dynamic supply-demand pricing algorithms and visualizing market volatility trends with Matplotlib.</p>
+      </article>
+
+      <article class="card project-card" data-category="java">
+        <span class="badge">HTML5 &bull; CSS3 &bull; Vanilla JS</span>
+        <h2>Responsive Developer Portfolio</h2>
+        <p>Mobile-first, W3C-validated portfolio website featuring CSS Grid layouts, custom keyframe animations, theme persistence, and accessible forms.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Cao Cuong Hung. Built from scratch with HTML5, CSS3 &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
